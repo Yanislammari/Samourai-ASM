@@ -1,0 +1,4 @@
+end:
+  mov AH, 4Ch
+  mov AL, 00h
+  int 21h

@@ -1,0 +1,10 @@
+MASM extern\run\run1.asm,extern\run\run1.obj;
+MASM extern\run\run2.asm,extern\run\run2.obj;
+MASM extern\run\run3.asm,extern\run\run3.obj;
+MASM extern\run\run4.asm,extern\run\run4.obj;
+MASM extern\run\run5.asm,extern\run\run5.obj;
+MASM extern\run\run6.asm,extern\run\run6.obj;
+MASM extern\run\run7.asm,extern\run\run7.obj;
+MASM extern\floor\floor.asm,extern\floor\floor.obj;
+MASM extern\enemies\fenemy1.asm,extern\enemies\fenemy1.obj;
+MASM extern\enemies\senemy1.asm,extern\enemies\senemy1.obj;
